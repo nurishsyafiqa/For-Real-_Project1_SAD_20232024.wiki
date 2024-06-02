@@ -1,5 +1,3 @@
-1. 1. 1. 
-
 ![P1- Conversation](https://github.com/nurishsyafiqa/For-Real-_Project1_SAD_20232024/assets/166273337/bac03b55-c8e6-43c3-827e-3b432a5b9d1a)
 ![Assign tasks for phase 2](https://github.com/nurishsyafiqa/For-Real-_Project1_SAD_20232024/assets/166273337/f3a56302-dbba-4d87-a865-2267d3280b60)
 ![Discuss pt1](https://github.com/nurishsyafiqa/For-Real-_Project1_SAD_20232024/assets/166273337/bb2c178e-3148-4779-a1e7-f766d6f5d719)
